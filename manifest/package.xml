@@ -5,6 +5,12 @@
 		<name>ApexClass</name>
 	</types>
 	<types>
+		<members>Lead2Opp_Stage_Field_Update</members>
+		<members>Map_Lead_To_Opportunity</members>
+		<members>Update_Lead_Stage_To_Payment_Completion_After_SPA</members>
+		<name>Flow</name>
+	</types>
+	<types>
 		<members>cpDocumentChecklist</members>
 		<members>cpEOI</members>
 		<members>cpJourneyDetail</members>

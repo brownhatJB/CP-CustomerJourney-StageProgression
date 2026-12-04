@@ -5,12 +5,19 @@
 		<name>ApexClass</name>
 	</types>
 	<types>
+		<members>cpDocumentChecklist</members>
+		<members>cpEOI</members>
 		<members>cpJourneyDetail</members>
 		<members>cpJourneyLeftPanel</members>
 		<members>cpJourneySiteVisit</members>
 		<members>cpJourneyStageContainer</members>
 		<members>cpJourneysList</members>
 		<members>cpJourneysPage</members>
+		<members>cpPaymentCompletion</members>
+		<members>cpPaymentPlan</members>
+		<members>cpSiteVisit</members>
+		<members>cpSpaSignature</members>
+		<members>cpUnitSelection</members>
 		<name>LightningComponentBundle</name>
 	</types>
 	<version>68.0</version>
